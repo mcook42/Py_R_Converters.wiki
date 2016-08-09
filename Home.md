@@ -5,7 +5,7 @@
 * Help convert old cumbersome, but useful R scripts into Python
 * Aid in scientific computing as R is more difficult to parallelize than Python
 
-### Scripts completed:
+### Scripts In Progress:
 * Basic R to Python 3 syntax converter
 * Basic Python to R syntax converter (helps R programmers learn Python)
 
